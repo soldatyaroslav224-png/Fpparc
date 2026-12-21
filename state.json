@@ -1,0 +1,27 @@
+{
+  "runtime": {
+    "checks": 0,
+    "errors": 0,
+    "found_total": 0,
+    "last_check": 0.0,
+    "last_error": null,
+    "last_error_sent": 0.0,
+    "last_ok": 0.0,
+    "last_report": 0.0,
+    "min_prices": {},
+    "offset": 0,
+    "pending_quiet": 0,
+    "seen": {}
+  },
+  "settings": {
+    "interval": 60,
+    "max_lots": 5,
+    "notify_mode": "new",
+    "paused": false,
+    "quiet": null,
+    "report_minutes": 0,
+    "target_price": 0.41,
+    "tz_offset": 3,
+    "urls": []
+  }
+}

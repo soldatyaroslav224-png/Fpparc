@@ -1,0 +1,1 @@
+"""FunPay price watcher bot."""

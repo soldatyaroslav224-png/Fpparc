@@ -1,1 +1,1 @@
-"""FunPay price watcher bot."""
+"""Telegram connection-check bot."""
